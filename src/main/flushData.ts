@@ -355,7 +355,7 @@ export async function flushF5CDNV6(): Promise<Array<string>> {
 export async function flushF5CDN(): Promise<Array<string>> {
 	return await getByJson(
 		'F5CDN',
-		'https://docs.cloud.f5.com/docs-v2/downloads/platform/reference/network-cloud-ref/ips-domains.json',
+		'https://docs.f5.com/distributed-cloud/reference/ips-domains.json',
 		['ipv4_cidrs'],
 		[],
 		(data: { services: { cdn: { ipv4_cidrs: Array<string> } } }) => {
